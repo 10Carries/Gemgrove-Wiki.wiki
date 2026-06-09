@@ -34,8 +34,7 @@ Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no
   <br>
 
 <p align="center">
-  <img src="https://placehold.co/600x300?text=Economy+and+Player+Shops+Screenshot" alt="Server Shops" width="600">
-  <br><i>Placeholder: Replace this link with a photo of the market marketplace, chest shops, or player plots.</i>
+  <img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/gemgrove_shop.png" alt="Server Shops" width="600">
 </p>
 
 The server shop allows you to buy and sell many items in exchange for money (in game currency, not exchangeable or related to irl currency). However, many items are not buyable or sellable in this shop. Many items also cost many times more to buy than to sell. This is to encourage buying and selling through [[Player Shops]] instead. Player shops allow any player to buy and sell and item using a chest in their claim. You can get to many player shops through [[Player Warps]].
@@ -54,8 +53,7 @@ The server shop allows you to buy and sell many items in exchange for money (in 
   <br>
 
 <p align="center">
-  <img src="https://placehold.co/600x300?text=Custom+Ores+and+Gems+Display" alt="Custom Items" width="600">
-  <br><i>Placeholder: Replace this link with an image showing your custom gems</i>
+  <img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/gemgrove_gemshop.png" alt="Custom Items" width="600">
 </p>
 
 [[Gems]] are the main attraction of this server. Gems grant various abilities to make life easier. They can do a lot from allowing you to mine multiple blocks at once to preventing hostile mobs from spawning in your claims. You can [[recycle|Recycle Gems]], [[fuse|Fuse Gems]], [[polish|Polish Gems]], [[socket|Socket Gems]], and [[enhance|Enhance Gems]] gems. To get gems, you need [[Gem Shards]]. With gem shards you can purchase [[shiny|Shiny Crate]] and [[shimmering|Shimmering Crate]] crates at `/warp gems` or the `/gemforge` command. You can also get Geodes from [[Guilds]] that give a gem.
