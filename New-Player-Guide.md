@@ -16,7 +16,7 @@ Welcome to the beginner's guide! This page will walk you through your very first
   <br>
 
 <p align="center">
-  <img src="https://placehold.co/600x300?text=Your+Server+Spawn+Screenshot" alt="Server Spawn" width="600">
+  <img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/gemgrove_spawn.png" alt="Server Spawn" width="600">
   <br><i>Placeholder: Replace this link with a screenshot of your server's spawn point or lobby area.</i>
 </p>
 
