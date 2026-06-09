@@ -17,7 +17,6 @@ Welcome to the beginner's guide! This page will walk you through your very first
 
 <p align="center">
   <img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/gemgrove_spawn.png" alt="Server Spawn" width="600">
-  <br><i>Placeholder: Replace this link with a screenshot of your server's spawn point or lobby area.</i>
 </p>
 
 Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no pvp or base griefing allowed. If you find unclaimed bases in the wild, you are not allowed to steal or break any part of it. This ensures that every player feels safe and that there is minimal toxicity in the community. You can join the server with Minecraft Java edition version 1.21.10 or later (however custom textures might break in higher versions). The server ip is play.gemgrove.gg
