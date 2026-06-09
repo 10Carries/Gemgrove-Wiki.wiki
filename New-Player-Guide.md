@@ -5,7 +5,7 @@ Welcome to the beginner's guide! This page will walk you through your very first
 ---
 
 ## Quick Navigation
-* [Server Info](#server-info) • [Money & Economy](#money-economy) • [Gems](#gems) • [Gold](#gold) • [Making a base]
+* [Server Info](#server-info) • [Money & Economy](#money-economy) • [Gems](#gems) • [Gold](#gold) • [Making a base](#starting)
 
 ---
 <a name="server-info"></a>
@@ -39,7 +39,7 @@ Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no
   <br><i>Placeholder: Replace this link with a photo of the market marketplace, chest shops, or player plots.</i>
 </p>
 
-The server store allows you to buy and sell many items in exchange for money (in game currency, not exchangeable or related to irl currency). However, many items are not buyable or sellable in this shop. Many items also cost many times more to buy than to sell. This is to encourage buying and selling through [[Player Shops]] instead. Player shops allow any player to buy and sell and item using a chest in their claim. You can get to many player shops through [[Player Warps]].
+The server shop allows you to buy and sell many items in exchange for money (in game currency, not exchangeable or related to irl currency). However, many items are not buyable or sellable in this shop. Many items also cost many times more to buy than to sell. This is to encourage buying and selling through [[Player Shops]] instead. Player shops allow any player to buy and sell and item using a chest in their claim. You can get to many player shops through [[Player Warps]].
 
 ### Making Money
 1. **[[Shop]] and [[Player Shops]]:** You can buy and sell many items to the shop or with your own player shop to make money.
@@ -59,14 +59,14 @@ The server store allows you to buy and sell many items in exchange for money (in
   <br><i>Placeholder: Replace this link with an image showing your custom gems</i>
 </p>
 
-[[Gems]] are the main attraction of this server. Gems grant various abilities to make life easier. They can do a lot from allowing you to mine multiple blocks at once to preventing hostile mobs from spawning in your claims. You can [[Recycle Gems | recycle]], [[Fuse Gems|fuse]], [[Polish Gems|polish]], [[Socket Gems|socket]], and [[Enhance Gems|enhance]] gems. To get gems, you need [[Gem Shards]]. With gem shards you can purchase [[Shiny Crate|shiny]] and [[Shimmering Crate|shimmering]] crates at `/warp gems` or the `/gemforge` command. You can also get Geodes from [[Guilds]] that give a gem.
+[[Gems]] are the main attraction of this server. Gems grant various abilities to make life easier. They can do a lot from allowing you to mine multiple blocks at once to preventing hostile mobs from spawning in your claims. You can [[recycle|Recycle Gems]], [[fuse|Fuse Gems]], [[polish|Polish Gems]], [[socket|Socket Gems]], and [[enhance|Enhance Gems]] gems. To get gems, you need [[Gem Shards]]. With gem shards you can purchase [[shiny|Shiny Crate]] and [[shimmering|Shimmering Crate]] crates at `/warp gems` or the `/gemforge` command. You can also get Geodes from [[Guilds]] that give a gem.
 
 
 ### Obtaining gems & gem shards
 1. **[[Bingo]]:** Completing a row, column, or diagonal of bingo awards you 500 gem shards.
 2. **[[Guilds]]:** Doing guild quests allows you to earn gem shards. The amount of gem shards you earn can be upgraded with [[Guild Upgrades]].
-3. **[[Parties | Gem Parties]]:** every (idk) [[Votes]], a gem party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gems will spawn in a specific area at spawn and you can run around to pick up the gems. Make sure your inventory has atleast 1 empty slot to be able to pickup gems.
-4. **[[Daily Rewards]]:** Every day, you can get gem shards just for playing using the `/dailies` command. The amount of gems you get increases based on your [[Ranks|rank]].
+3. **[[Gem Parties | Parties]]:** every (idk) [[Votes]], a gem party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gems will spawn in a specific area at spawn and you can run around to pick up the gems. Make sure your inventory has atleast 1 empty slot to be able to pickup gems.
+4. **[[Daily Rewards]]:** Every day, you can get gem shards just for playing using the `/dailies` command. The amount of gems you get increases based on your [[rank|Ranks]].
 5. **[[Crates]]:** You can get gem shards as a possible reward from [[Vote Crate]], [[Jeweled Crate]], or [[AFK Crate]].
 
 </details>
@@ -82,19 +82,33 @@ The server store allows you to buy and sell many items in exchange for money (in
   <br><i>Placeholder: Replace this link with a screenshot of a prominent community guild hall, town, or faction base.</i>
 </p>
 
-Gold is the servers premium currency. It can be spent to get [[Crates|crate keys]], decor coupons, boosts, and gem crates. Spending gold allows you to increase your [[Ranks|rank]] to get cool rewards like commands, more sethome locations, more player warps, more daily gem shards, more player vaults, and more. You can also use gold to get [[Legacy Crate Keys]] or [[Legacy Shop|directly purchase]] a legacy item of your choice.
+Gold is the servers premium currency. It can be spent to get [[crate keys|Crates]], [[decor coupons|Decor Coupons]], [[boosts|Boosts]], and [[gem crates|Crates]]. Spending gold allows you to increase your [[rank|Ranks]] to get cool rewards like commands, more sethome locations, more player warps, more [[daily gem shards|Dailies]], more [[Player Vaults]], and more. You can also use gold to get [[Legacy Crate Keys]] or [[directly purchase|Legacy Shop]] a [[legacy item|Legacy Items]] of your choice.
 ### Obtaining gold
 1. **[[Bingo]]:** Completing any Bingo cell gives 100 gold.
 2. **[[Guilds]]:** Doing guild quests allows you to earn gold. The amount of gold you earn can be upgraded with [[Guild Upgrades]].
 3. **[[Parties | Gold Parties]]:** After a certain amount (idk how much) of irl money has been spent in the [[Server Store]] a gold party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gold will spawn in a specific area at spawn and you can run around to pick up the gold. Make sure your inventory has atleast 1 empty slot to be able to pickup gold.
 4. **[[Crates]]:** You can get gold as a possible reward from the [[Vote Crate]].
-5. **[[Server Store]]:** Buying items from the server store gives you gold in game.
+5. **[[Server Store]]:** You can buy gold from the server store for real money. Buying other items on the server store may also count as "spent gold" towards upgrading your in game [[Ranks|rank]].
 
 </details>
 
+<br>
+<a name="starting"></a>
+<details open>
+  <summary><b># 5. Start making your own home (Click to Collapse)</b></summary>
+  <br>
+
+<p align="center">
+  <img src="https://placehold.co/600x300?text=Guild+Hall+or+Base+Showcase" alt="Guild System" width="600">
+  <br><i>Placeholder: Replace this link with a screenshot of a prominent community guild hall, town, or faction base.</i>
+</p>
+
+To start making you base, use `/rtp` to teleport in a random location in a world. You can make a base either in [[The Grove]] or [[The Orchard]]. The Grove is a vanilla Minecraft world that will never reset. This world follows vanilla Minecraft World Generation and rules. The Orchard has custom world generation with large custom biomes and will also never reset. The world generation here is very pretty for player that want different scenery around their base. You can [[Claim Land|claim land]] in both of these worlds to keep it safe and marked off for you to use. To gather resources, you can go to the [[resource overworld, nether, and end|Resource Worlds]]. These worlds do not have land claims enabled. These will be reset occasionally so don't build anything you want to claim in here. Try to go in these worlds to get resources instead of The Grove or The Orchard to avoid damaging land that someone might want to claim in the future.
+
+</details>
 ---
 
-> 💡 **Editor's Note:** Notice a command missing or an outdated currency value? Log into your free GitHub account and click the **Edit** button at the top right of this page to keep our community guide up to date!
+> 💡 **Editor's Note:** Notice missing information that you think is important? Log into your free GitHub account and click the **Edit** button at the top right of this page to keep our community guide up to date!
 
 <table>
   <tr>
