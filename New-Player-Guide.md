@@ -64,8 +64,8 @@ The server store allows you to buy and sell many items in exchange for money (in
 
 ### Obtaining gems & gem shards
 1. **[[Bingo]]:** Completing a row, column, or diagonal of bingo awards you 500 gem shards.
-2. **[[Guilds]]:** Doing guild quests allows you to earn gem shards. The amount of gem shards you earn through both of these methods can be upgraded with [[Guild Upgrades]].
-3. **[[Paries | Gem Parties]]:** every (idk) [[Votes]], a gem party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gems will spawn in a specific area at spawn and you can run around to pick up the gems. Make sure your inventory has atleast 1 empty slot to be able to pickup gems.
+2. **[[Guilds]]:** Doing guild quests allows you to earn gem shards. The amount of gem shards you earn can be upgraded with [[Guild Upgrades]].
+3. **[[Parties | Gem Parties]]:** every (idk) [[Votes]], a gem party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gems will spawn in a specific area at spawn and you can run around to pick up the gems. Make sure your inventory has atleast 1 empty slot to be able to pickup gems.
 4. **[[Daily Rewards]]:** Every day, you can get gem shards just for playing using the `/dailies` command. The amount of gems you get increases based on your [[Ranks|rank]].
 5. **[[Crates]]:** You can get gem shards as a possible reward from [[Vote Crate]], [[Jeweled Crate]], or [[AFK Crate]].
 
@@ -82,15 +82,36 @@ The server store allows you to buy and sell many items in exchange for money (in
   <br><i>Placeholder: Replace this link with a screenshot of a prominent community guild hall, town, or faction base.</i>
 </p>
 
-Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur? Ut aliquid ex ea commodi consequatur.
-
-### Guild Progression
-* **Level 1 Guild:** Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam.
-* **Level 2 Guild:** Nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit.
-* **Level 3 Guild:** Velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo.
+Gold is the servers premium currency. It can be spent to get [[Crates|crate keys]], decor coupons, boosts, and gem crates. Spending gold allows you to increase your [[Ranks|rank]] to get cool rewards like commands, more sethome locations, more player warps, more daily gem shards, more player vaults, and more. You can also use gold to get [[Legacy Crate Keys]] or [[Legacy Shop|directly purchase]] a legacy item of your choice.
+### Obtaining gold
+1. **[[Bingo]]:** Completing any Bingo cell gives 100 gold.
+2. **[[Guilds]]:** Doing guild quests allows you to earn gold. The amount of gold you earn can be upgraded with [[Guild Upgrades]].
+3. **[[Parties | Gold Parties]]:** After a certain amount (idk how much) of irl money has been spent in the [[Server Store]] a gold party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gold will spawn in a specific area at spawn and you can run around to pick up the gold. Make sure your inventory has atleast 1 empty slot to be able to pickup gold.
+4. **[[Crates]]:** You can get gold as a possible reward from the [[Vote Crate]].
+5. **[[Server Store]]:** Buying items from the server store gives you gold in game.
 
 </details>
 
 ---
 
 > 💡 **Editor's Note:** Notice a command missing or an outdated currency value? Log into your free GitHub account and click the **Edit** button at the top right of this page to keep our community guide up to date!
+
+<table>
+  <tr>
+    <td bgcolor="#8b8b8b" width="52" height="52" align="center" valign="middle" title="LEGENDARY CRATE KEY&#10;• Drop Chance: 1%&#10;• Rarity: Mythic">
+      <img src="https://assets.minecraftheads.com/heads/6b9bc2a45b73d2a0ed138d629a43a6d71b7b0559e3597d6d538f5f08caee889c.png" width="32" height="32" style="max-width:32px; max-height:32px; object-fit:contain;">
+    </td>
+    <td bgcolor="#8b8b8b" width="52" height="52" align="center" valign="middle" title="DIAMOND BLOCK x4&#10;• Drop Chance: 10%&#10;• Rarity: Rare">
+      <img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/block/diamond_block.png" width="32" height="32" style="max-width:32px; max-height:32px; object-fit:contain;">
+    </td>
+    <td bgcolor="#8b8b8b" width="52" height="52" align="center" valign="middle" title="SERVER GEM: RUBY&#10;• Drop Chance: 15%&#10;• Rarity: Uncommon">
+      <img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/item/ruby.png" width="32" height="32" style="max-width:32px; max-height:32px; object-fit:contain;">
+    </td>
+    <td bgcolor="#8b8b8b" width="52" height="52" align="center" valign="middle" title="GOLDEN APPLE x2&#10;• Drop Chance: 25%&#10;• Rarity: Common">
+      <img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/item/golden_apple.png" width="32" height="32" style="max-width:32px; max-height:32px; object-fit:contain;">
+    </td>
+    <td bgcolor="#8b8b8b" width="52" height="52" align="center" valign="middle" title="Empty Slot">
+      <img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/block/air.png" width="32" height="32" style="max-width:32px; max-height:32px; object-fit:contain;">
+    </td>
+  </tr>
+</table>
