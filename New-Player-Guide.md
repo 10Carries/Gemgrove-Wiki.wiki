@@ -5,7 +5,7 @@ Welcome to the beginner's guide! This page will walk you through your very first
 ---
 
 ## Quick Navigation
-* [Server Info](#server-info) • [[Money & Economy]] • [[Gems & Gold]]
+* [Server Info](#server-info) • [Money & Economy](#money-economy) • [[Gems & Gold]]
 
 ---
 <a name="server-info"></a>
@@ -29,7 +29,7 @@ Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no
 </details>
 
 <br>
-
+<a name="money-economy"></a>
 <details open>
   <summary><b># 2. Money & Server Economy (Click to Collapse)</b></summary>
   <br>
@@ -39,11 +39,11 @@ Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no
   <br><i>Placeholder: Replace this link with a photo of the market marketplace, chest shops, or player plots.</i>
 </p>
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The server store allows you to buy and sell many items in exchange for money (in game currency, not exchangeable or related to irl currency). However, many items are not buyable or sellable in this shop. Many items also cost many times more to buy than to sell. This is to encourage buying and selling through [[Player Shops]]. Player shops allow any player to buy and sell and item using a chest in their claim. You can get to many player shops through [[Player Warps]].
 
-### Making Your First Dollar
-1. **Lorem Ipsum:** Sed ut perspiciatis unde omnis iste natus error sit voluptatem.
-2. **Dolor Sit:** Accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
+### Making Money
+1. **[[Shop]] and [[Player Shops]]:** You can buy and sell many items to the shop or with your own player shop to make money.
+2. **[[Guilds]] and [[Passive Income]]:** Doing guild quests allows you to earn money. Guilds also provide passive income to help you earn money over time. The amount of money you earn through both of these methods can be upgraded with [[Guild Upgrades]]
 3. **Amet Consectetur:** Inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
 
 </details>
