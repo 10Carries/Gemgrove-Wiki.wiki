@@ -5,7 +5,7 @@ Welcome to the beginner's guide! This page will walk you through your very first
 ---
 
 ## Quick Navigation
-* [Server Info](#server-info) • [Money & Economy](#money-economy) • [[Gems & Gold]]
+* [Server Info](#server-info) • [Money & Economy](#money-economy) • [Gems](#gems) • [Gold](#gold) • [Making a base]
 
 ---
 <a name="server-info"></a>
@@ -21,11 +21,11 @@ Welcome to the beginner's guide! This page will walk you through your very first
 </p>
 
 Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no pvp or base griefing allowed. If you find unclaimed bases in the wild, you are not allowed to steal or break any part of it. This ensures that every player feels safe and that there is minimal toxicity in the community. You can join the server with Minecraft Java edition version 1.21.10 or later (however custom textures might break in higher versions). The server ip is play.gemgrove.gg
-### Essential Commands
-* `/spawn` - Teleport to spawn
-* `/warp` - Warp to many important places around the server spawn
-* `/rules` - View all server rules
-
+### Important Commands
+* `/spawn` - Teleport to the [[Server Spawn]]
+* `/warp` - [[Warps]] allow you to teleport to many important places around the server
+* `/rules` - View all [[Server Rules]]
+* `/quests` - You can do [[Quests]] around spawn for a variety of rewards.
 </details>
 
 <br>
@@ -39,46 +39,42 @@ Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no
   <br><i>Placeholder: Replace this link with a photo of the market marketplace, chest shops, or player plots.</i>
 </p>
 
-The server store allows you to buy and sell many items in exchange for money (in game currency, not exchangeable or related to irl currency). However, many items are not buyable or sellable in this shop. Many items also cost many times more to buy than to sell. This is to encourage buying and selling through [[Player Shops]]. Player shops allow any player to buy and sell and item using a chest in their claim. You can get to many player shops through [[Player Warps]].
+The server store allows you to buy and sell many items in exchange for money (in game currency, not exchangeable or related to irl currency). However, many items are not buyable or sellable in this shop. Many items also cost many times more to buy than to sell. This is to encourage buying and selling through [[Player Shops]] instead. Player shops allow any player to buy and sell and item using a chest in their claim. You can get to many player shops through [[Player Warps]].
 
 ### Making Money
 1. **[[Shop]] and [[Player Shops]]:** You can buy and sell many items to the shop or with your own player shop to make money.
-2. **[[Guilds]] and [[Passive Income]]:** Doing guild quests allows you to earn money. Guilds also provide passive income to help you earn money over time. The amount of money you earn through both of these methods can be upgraded with [[Guild Upgrades]]
-3. **Amet Consectetur:** Inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+2. **[[Guilds]] and [[Passive Income]]:** Doing guild quests allows you to earn money. Guilds also provide passive income to help you earn money over time. The amount of money you earn through both of these methods can be upgraded with [[Guild Upgrades]].
+3. **[[Auction House]]:** You can sell any items or custom items through the auction house to other players. You can either sell items for a price of your choice or can allow people to bid on the item.
 
 </details>
 
 <br>
-
+<a name="gems"></a>
 <details open>
-  <summary><b># 3. Currency: Gold & Custom Gems (Click to Collapse)</b></summary>
+  <summary><b># 3. Gems (Click to Collapse)</b></summary>
   <br>
 
 <p align="center">
   <img src="https://placehold.co/600x300?text=Custom+Ores+and+Gems+Display" alt="Custom Items" width="600">
-  <br><i>Placeholder: Replace this link with an image showing your custom gem blocks, mining areas, or physical gold items.</i>
+  <br><i>Placeholder: Replace this link with an image showing your custom gems</i>
 </p>
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet.
+[[Gems]] are the main attraction of this server. Gems grant various abilities to make life easier. They can do a lot from allowing you to mine multiple blocks at once to preventing hostile mobs from spawning in your claims. You can [[Recycle Gems | recycle]], [[Fuse Gems|fuse]], [[Polish Gems|polish]], [[Socket Gems|socket]], and [[Enhance Gems|enhance]] gems. To get gems, you need [[Gem Shards]]. With gem shards you can purchase [[Shiny Crate|shiny]] and [[Shimmering Crate|shimmering]] crates at `/warp gems` or the `/gemforge` command. You can also get Geodes from [[Guilds]] that give a gem.
 
-<details>
-  <summary><b>▼ View Gem & Gold Exchange Rates</b></summary>
-  <br>
 
-  | Resource | Base Value | Main Uses |
-  | :--- | :--- | :--- |
-  | Raw Gold | Lorem Ipsum | Dolor sit amet |
-  | Custom Ruby | Lorem Ipsum | Consectetur elit |
-  | Custom Sapphire | Lorem Ipsum | Ut enim ad minim |
-
-</details>
+### Obtaining gems & gem shards
+1. **[[Bingo]]:** Completing a row, column, or diagonal of bingo awards you 500 gem shards.
+2. **[[Guilds]]:** Doing guild quests allows you to earn gem shards. The amount of gem shards you earn through both of these methods can be upgraded with [[Guild Upgrades]].
+3. **[[Paries | Gem Parties]]:** every (idk) [[Votes]], a gem party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gems will spawn in a specific area at spawn and you can run around to pick up the gems. Make sure your inventory has atleast 1 empty slot to be able to pickup gems.
+4. **[[Daily Rewards]]:** Every day, you can get gem shards just for playing using the `/dailies` command. The amount of gems you get increases based on your [[Ranks|rank]].
+5. **[[Crates]]:** You can get gem shards as a possible reward from [[Vote Crate]], [[Jeweled Crate]], or [[AFK Crate]].
 
 </details>
 
 <br>
-
+<a name="gold"></a>
 <details open>
-  <summary><b># 4. Joining and Building Guilds (Click to Collapse)</b></summary>
+  <summary><b># 4. Gold (Click to Collapse)</b></summary>
   <br>
 
 <p align="center">
