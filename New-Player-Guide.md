@@ -34,7 +34,7 @@ Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no
   <br>
 
 <p align="center">
-  <img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/gemgrove_shop.png" alt="Server Shops" width="600">
+  <img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/gemgrove_shop.png" alt="Server Shops" width="400">
 </p>
 
 The server shop allows you to buy and sell many items in exchange for money (in game currency, not exchangeable or related to irl currency). However, many items are not buyable or sellable in this shop. Many items also cost many times more to buy than to sell. This is to encourage buying and selling through [[Player Shops]] instead. Player shops allow any player to buy and sell and item using a chest in their claim. You can get to many player shops through [[Player Warps]].
