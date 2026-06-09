@@ -1,7 +1,9 @@
 # Welcome to the Gemgrove Wiki!
-### This is an unofficial Wiki for the gemgrove Minecraft server
-### Mincraft Java 1.21.10+
-### ip:play.gemgrove.gg
+**This is an unofficial Wiki for the gemgrove Minecraft server**
+
+**Mincraft Java 1.21.10+**
+
+**ip:play.gemgrove.gg**
 ## Suggested pages
 * New player guide
 * Gems
