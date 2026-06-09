@@ -5,10 +5,10 @@ Welcome to the beginner's guide! This page will walk you through your very first
 ---
 
 ## Quick Navigation
-* [[Server Info & Rules]] • [[Money & Economy]] • [[Gems & Gold]] • [[Guilds & Factions]]
+* [Server Info](#server-info) • [[Money & Economy]] • [[Gems & Gold]]
 
 ---
-
+<a name="server-info"></a>
 <br>
 
 <details open>
