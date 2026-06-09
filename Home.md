@@ -5,29 +5,29 @@
 
 **ip:play.gemgrove.gg**
 ## Suggested pages
-* New player guide
-* Gems
-* Gold
-* Crates
-* Guilds
-* Quests
-* Shop
-* Daily Rewards
+* [[New player guide]]
+* [[Gems]]
+* [[Gold]]
+* [[Crates]]
+* [[Guilds]]
+* [[Quests]]
+* [[Shop]]
+* [[Daily Rewards]]
 
 ## All pages & sub pages (Alphabetical)
 (If anyone adds a page for anything, please add a link below)
-* Bingo
-* Crates
-* Daily Rewards
-* Gear Crate
-* Gems
-* Gold
-* Guilds
-* Jeweled Crate
-* Legacy Crate
-* Legacy Shop
-* New player guide
-* Quests
-* Shop
-* Spawner Crate
-* Vote Crate
+* [[Bingo]]
+* [[Crates]]
+* [[Daily Rewards]]
+* [[Gear Crate]]
+* [[Gems]]
+* [[Gold]]
+* [[Guilds]]
+* [[Jeweled Crate]]
+* [[Legacy Crate]]
+* [[Legacy Shop]]
+* [[New player guide]]
+* [[Quests]]
+* [[Shop]]
+* [[Spawner Crate]]
+* [[Vote Crate]]
