@@ -31,7 +31,8 @@ Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shi
 </details>
 
 
-<a name="polish"></a><details open>
+<a name="polish"></a>
+<details open>
 <summary><h3> Polish Gems </h3></summary>
 </details>
 
@@ -54,6 +55,7 @@ Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shi
 </details>
 
 
+<a name="all"></a>
 <details open>
   <summary><h3> All Gems </h3></summary>
   <br>
