@@ -3,6 +3,16 @@
 
 ### How to get gems
 
+### Fuse Gems
+
+### Polish Gems
+
+### Socket Gems
+
+### Enhance Gems
+
+### Recycle Gems
+
 ### All gems
 
 <details open>
