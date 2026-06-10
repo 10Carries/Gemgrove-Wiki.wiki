@@ -16,9 +16,11 @@
 
 ## All pages & sub pages (Alphabetical)
 (If anyone adds a page for anything, please add a link below)
+* [[Auction House]]
 * [[Bingo]]
 * [[Crates]]
 * [[Daily Rewards]]
+* [[Discord]]
 * [[Gear Crate]]
 * [[Gems]]
 * [[Gold]]
@@ -27,7 +29,13 @@
 * [[Legacy Crate]]
 * [[Legacy Shop]]
 * [[New player guide]]
+* [[Player Shops]]
+* [[Player Warps]]
 * [[Quests]]
+* [[Server Rules]]
+* [[Server Spawn]]
 * [[Shop]]
 * [[Spawner Crate]]
+* [[Store]]
 * [[Vote Crate]]
+* [[Warps]]
