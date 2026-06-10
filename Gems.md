@@ -15,13 +15,23 @@ Gems are the main attraction of the server. Gems are meant to help you in qualit
 <details open>
 <summary><h3> How to get gems </h3></summary>
 
-Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shiny and shimmering crates can be bought by either [gem shards](#shards) or [[gold|Gold]].
+Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shiny and shimmering crates can be bought by either [gem shards](#shards) or [[gold|Gold]]. Geodes can be gotten by completing [[guild quests|Guilds]]. Shiny and shimmering crates give 5 gem related items (gem, enhancer, or polish). Geodes give 1 gem matching the rarity of the geode.
 </details>
 
 
 <a name="shards"></a>
 <details open>
 <summary><h3> Gem Shards </h3></summary>
+
+Gem shards are a currency used to purchase [[Shiny Crates]] and [[Shimmering Crates]]. They can also be used to fuse gems. 
+
+### Obtaining gem shards
+1. **[[Bingo]]:** Completing a row, column, or diagonal of bingo awards you 500 gem shards.
+2. **[[Guilds]]:** Doing guild quests allows you to earn gem shards. The amount of gem shards you earn can be upgraded with [[Guild Upgrades]].
+3. **[[Gem Parties | Parties#gem]]:** every (idk) [[Votes]], a gem party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gems will spawn in a specific area at spawn and you can run around to pick up the gems. Make sure your inventory has atleast 1 empty slot to be able to pickup gems.
+4. **[[Daily Rewards]]:** Every day, you can get gem shards just for playing using the `/dailies` command. The amount of gems you get increases based on your [[rank|Ranks]].
+5. **[[Crates]]:** You can get gem shards as a possible reward from [[Vote Crate]], [[Jeweled Crate]], or [[AFK Crate]].
+6. **[Recycling](#recycle):** You can recycle unwanted gems for some gem shards.
 </details>
 
 
