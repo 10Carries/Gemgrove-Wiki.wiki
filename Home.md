@@ -14,7 +14,7 @@
 * [[Shop]]
 * [[Daily Rewards]]
 
-## All pages & sub pages (Alphabetical)
+## All pages (Alphabetical)
 (If anyone adds a page for anything, please add a link below)
 * [[Auction House]]
 * [[Badges]]
@@ -44,6 +44,7 @@
 * [[Player Shops]]
 * [[Player Warps]]
 * [[Plushies]]
+* [[Pride Crate]]
 * [[Quests]]
 * [[Ranks]]|
 * [[Resource Worlds]]
@@ -52,8 +53,11 @@
 * [[Shop]]
 * [[Spawner Crate]]
 * [[Store]]
+* [[Summer Crate]]
 * [[The Grove]]
 * [[The Orchard]]
+* [[Valentines Crate]]
 * [[Vote Crate]]
 * [[Voting]]
 * [[Warps]]
+* [[Winter Crate]]
