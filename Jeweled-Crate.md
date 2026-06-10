@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td>Release Date</td>
-<td>tbd if this is needed</td>
+<td>tbd if this is needed or to replace this</td>
 </tr>
 </table>
 Test text
