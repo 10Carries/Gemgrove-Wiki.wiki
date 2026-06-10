@@ -1,4 +1,9 @@
 # Gems
+### Quick Navigation
+* [Server Info](#server-info) • [Money & Economy](#money-economy) • [Gems](#gems) • [Gold](#gold) • [Making a base](#starting)
+
+---
+
 ### What are gems
 
 ### How to get gems
