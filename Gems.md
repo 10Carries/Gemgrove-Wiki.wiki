@@ -1,8 +1,9 @@
 # Gems
 ### Quick Navigation
-* [What are Gems](#what) • [How to get Gems](#how) • [Gem Shards](#shards) • [Fuse Gems](#Fuse-Gems) • [Polish Gems](#polish) • [Socket Gems](#socket) • [Enhance Gems](#enhance) • [Recycle Gems](#recycle) • [All Gems](#all) 
+* [What are Gems](#what) • [How to get Gems](#how) • [Gem Shards](#shards) • [Fuse Gems](#fuse) • [Polish Gems](#polish) • [Socket Gems](#socket) • [Enhance Gems](#enhance) • [Recycle Gems](#recycle) • [All Gems](#all) 
 
 ---
+<a name="what"></a>
 <details open>
 <summary><h3> What are gems </h3></summary>
 
@@ -10,6 +11,7 @@ Gems are the main attraction of the server. Gems are meant to help you in qualit
 </details>
 
 
+<a name="how"></a>
 <details open>
 <summary><h3> How to get gems </h3></summary>
 
@@ -17,31 +19,36 @@ Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shi
 </details>
 
 
+<a name="shards"></a>
 <details open>
 <summary><h3> Gem Shards </h3></summary>
 </details>
 
 
+<a name="fuse"></a>
 <details open>
 <summary><h3> Fuse Gems </h3></summary>
 </details>
 
 
-<details open>
+<a name="polish"></a><details open>
 <summary><h3> Polish Gems </h3></summary>
 </details>
 
 
+<a name="socket"></a>
 <details open>
 <summary><h3> Socket Gems </h3></summary>
 </details>
 
 
+<a name="enhance"></a>
 <details open>
 <summary><h3> Enhance Gems </h3></summary>
 </details>
 
 
+<a name="recycle"></a>
 <details open>
 <summary><h3> Recycle Gems </h3></summary>
 </details>
