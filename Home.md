@@ -38,6 +38,7 @@
 * [[Legacy Crate]]
 * [[Legacy Shop]]
 * [[New player guide]]
+* [[Page Editing Help & Shortcuts]]
 * [[Parties]]
 * [[Pets]]
 * [[Player Shops]]
