@@ -4,7 +4,7 @@ Welcome to the beginner's guide! This page will walk you through your very first
 
 ---
 
-## Quick Navigation
+### Quick Navigation
 * [Server Info](#server-info) • [Money & Economy](#money-economy) • [Gems](#gems) • [Gold](#gold) • [Making a base](#starting)
 
 ---
