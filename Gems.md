@@ -1,33 +1,54 @@
 # Gems
 ### Quick Navigation
-* [Server Info](#server-info) • [Money & Economy](#money-economy) • [Gems](#gems) • [Gold](#gold) • [Making a base](#starting)
+* [What are Gems](#what) • [How to get Gems](#how) • [Gem Shards](#shards) • [Fuse Gems](#Fuse-Gems) • [Polish Gems](#polish) • [Socket Gems](#socket) • [Enhance Gems](#enhance) • [Recycle Gems](#recycle) • [All Gems](#all) 
 
 ---
-
-### What are gems
+<details open>
+<summary><h3> What are gems </h3></summary>
 
 Gems are the main attraction of the server. Gems are meant to help you in quality of life ways. Every gem comes with an ability to help you out and make your life easier. Gems come in 6 rarities from Common to Ethereal. There are 2 types of gems, ability gems and upgradable gems. All gems come in 2 forms, as a gem or as an enhancer. Ability gems always do the same thing and they can't be [polished](#polish). For example the [Thoughtful Lumberjack](#example1) gem always replaces a mined log with a sapling if it is on dirt and you have the correct sapling in your inventory. On the other hand, upgradable gems like the [Tree Feller](#example2) gem mines 1-5 extra logs depending on it's star level. The star level can be increased by polishing it. You can [enhance](#enhance) a gem to get gems with multiple effects, but each gem can only be enhanced 1 time.
+</details>
 
-### How to get gems
-
-Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shiny and shimmering crates can be bought by either [gem shards](#shards) or [[gold|Gold]].
-
-### Gem Shards
-
-### Fuse Gems
-
-### Polish Gems
-
-### Socket Gems
-
-### Enhance Gems
-
-### Recycle Gems
-
-### All gems
 
 <details open>
-  <summary><b>▼ All Gems (Click to Collapse Master Menu)</b></summary>
+<summary><h3> How to get gems </h3></summary>
+
+Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shiny and shimmering crates can be bought by either [gem shards](#shards) or [[gold|Gold]].
+</details>
+
+
+<details open>
+<summary><h3> Gem Shards </h3></summary>
+</details>
+
+
+<details open>
+<summary><h3> Fuse Gems </h3></summary>
+</details>
+
+
+<details open>
+<summary><h3> Polish Gems </h3></summary>
+</details>
+
+
+<details open>
+<summary><h3> Socket Gems </h3></summary>
+</details>
+
+
+<details open>
+<summary><h3> Enhance Gems </h3></summary>
+</details>
+
+
+<details open>
+<summary><h3> Recycle Gems </h3></summary>
+</details>
+
+
+<details open>
+  <summary><h3> All Gems </h3></summary>
   <br>
 
   <p align="center">
