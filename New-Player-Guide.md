@@ -12,7 +12,7 @@ Welcome to the beginner's guide! This page will walk you through and introduce y
 <br>
 
 <details open>
-  <summary><b># 1. Server Information & Spawn (Click to Collapse)</b></summary>
+  <summary><h3> 1. Server Information & Spawn </h3></summary>
   <br>
 
 <p align="center">
@@ -30,7 +30,7 @@ Gemgrove is a peaceful and friendly server. Keep inventory is on and there is no
 <br>
 <a name="money-economy"></a>
 <details open>
-  <summary><b># 2. Money & Server Economy (Click to Collapse)</b></summary>
+  <summary><h3> 2. Money & Server Economy</summary>
   <br>
 
 <p align="center">
@@ -49,7 +49,7 @@ The server shop allows you to buy and sell many items in exchange for money (in 
 <br>
 <a name="gems"></a>
 <details open>
-  <summary><b># 3. Gems (Click to Collapse)</b></summary>
+  <summary><h3>3. Gems</h3></summary>
   <br>
 
 <p align="center">
@@ -71,7 +71,7 @@ The server shop allows you to buy and sell many items in exchange for money (in 
 <br>
 <a name="gold"></a>
 <details open>
-  <summary><b># 4. Gold (Click to Collapse)</b></summary>
+  <summary><h3>4. Gold</h3></summary>
   <br>
 
 <p align="center">
@@ -92,7 +92,7 @@ Gold is the servers premium currency. It can be spent to get [[crate keys|Crates
 <br>
 <a name="starting"></a>
 <details open>
-  <summary><b># 5. Start making your own home (Click to Collapse)</b></summary>
+  <summary><h3> 5. Start making your own home</h3></summary>
   <br>
 
 <p align="center">
