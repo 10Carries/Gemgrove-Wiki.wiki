@@ -65,6 +65,7 @@ The server shop allows you to buy and sell many items in exchange for money (in 
 3. **[[Gem Parties | Parties]]:** every (idk) [[Votes]], a gem party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gems will spawn in a specific area at spawn and you can run around to pick up the gems. Make sure your inventory has atleast 1 empty slot to be able to pickup gems.
 4. **[[Daily Rewards]]:** Every day, you can get gem shards just for playing using the `/dailies` command. The amount of gems you get increases based on your [[rank|Ranks]].
 5. **[[Crates]]:** You can get gem shards as a possible reward from [[Vote Crate]], [[Jeweled Crate]], or [[AFK Crate]].
+6. **[[Recycling|Gems#recycle]]:** You can recycle unwanted gems for some gem shards.
 
 </details>
 
