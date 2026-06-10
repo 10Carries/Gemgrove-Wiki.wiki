@@ -6,7 +6,13 @@
 
 ### What are gems
 
+Gems are the main attraction of the server. Gems are meant to help you in quality of life ways. Every gem comes with an ability to help you out and make your life easier. Gems come in 6 rarities from Common to Ethereal. There are 2 types of gems, ability gems and upgradable gems. All gems come in 2 forms, as a gem or as an enhancer. Ability gems always do the same thing and they can't be [polished](#polish). For example the [Thoughtful Lumberjack](#example1) gem always replaces a mined log with a sapling if it is on dirt and you have the correct sapling in your inventory. On the other hand, upgradable gems like the [Tree Feller](#example2) gem mines 1-5 extra logs depending on it's star level. The star level can be increased by polishing it. You can [enhance](#enhance) a gem to get gems with multiple effects, but each gem can only be enhanced 1 time.
+
 ### How to get gems
+
+Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shiny and shimmering crates can be bought by either [gem shards](#shards) or [[gold|Gold]].
+
+### Gem Shards
 
 ### Fuse Gems
 
