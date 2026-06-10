@@ -1,6 +1,6 @@
 # Guide: Getting Started
 
-Welcome to the beginner's guide! This page will walk you through your very first day on the server and introduce you to our core gameplay mechanics. Use the navigation links or scroll below to explore our world systems.
+Welcome to the beginner's guide! This page will walk you through and introduce you to our core gameplay mechanics. Use the navigation links or scroll below to learn about the server's main features.
 
 ---
 
