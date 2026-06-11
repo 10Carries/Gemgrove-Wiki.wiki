@@ -1,3 +1,5 @@
+When you edit a page, check the Preview to make sure nothing broke before you save.
+<a name="link"></a>
 ## Link to a specific section on this page:<br>
 do `[Visible text](#assigned-name)` where the fast link is
 <br>
@@ -50,7 +52,7 @@ To have link name be different than the page name do:
 
 To link to the specific part of another page:<br>
 `[[display text|Page Title#assigned-name]]`<br>
-Assigned name is the name of the subheader on the other page.
+Assigned name is the same as [here](#link)
 
 [[page name]]<br>
 [[display text|page name]]<br>
