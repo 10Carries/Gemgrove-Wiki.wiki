@@ -14,6 +14,9 @@
 * [[Shop]]
 * [[Daily Rewards]]
 
+If you want to add or edit page, info here on how some editing works:
+[[Page Editing Help & Shortcuts]]
+
 ## All pages (Alphabetical)
 (If anyone adds a page for anything, please add a link below)
 * [[Auction House]]
