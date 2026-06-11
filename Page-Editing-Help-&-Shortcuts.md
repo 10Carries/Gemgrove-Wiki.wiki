@@ -14,7 +14,7 @@ replace Visible text with what you want the link they press to say. replace assi
   `<img src="insert link here" alt="Server Spawn" width="600">`
 <br>
 `</p>`<br>
-Replace insert link here with a link to an image. If the image is a custom image(like server screenshot) not available online, message .timthetom on discord and ask him to add the image to the github repository so it can be used on any page.
+Replace insert link here with a link to an image. If the image is a custom image(like server screenshot) not available online, message .timthetom on discord and ask him to add the image to the github repository so it can be used on any page. Change width=600 to a different number to change the scale of the image to make it fit in better.
 <p align="center">
   <img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/gemgrove_spawn.png" alt="Server Spawn" width="600">
 </p>
