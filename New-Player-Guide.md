@@ -82,11 +82,11 @@ The server shop allows you to buy and sell many items in exchange for money (in 
 
 Gold is the servers premium currency. It can be spent to get [[crate keys|Crates]], [[decor coupons|Decor Coupons]], [[boosts|Boosts]], and [[gem crates|Crates]]. Spending gold allows you to increase your [[rank|Ranks]] to get cool rewards like commands, more sethome locations, more player warps, more [[daily gem shards|Dailies]], more [[Player Vaults]], and more. You can also use gold to get [[Legacy Crate Keys]] or [[directly purchase|Legacy Shop]] a [[legacy item|Legacy Items]] of your choice.
 ### Obtaining gold
-1. **[[Bingo]]:** Completing any Bingo cell gives 100 gold.
-2. **[[Guilds]]:** Doing guild quests allows you to earn gold. The amount of gold you earn can be upgraded with [[Guild Upgrades]].
-3. **[[Parties | Gold Parties]]:** After a certain amount (idk how much) of irl money has been spent in the [[Server Store]] a gold party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gold will spawn in a specific area at spawn and you can run around to pick up the gold. Make sure your inventory has atleast 1 empty slot to be able to pickup gold.
-4. **[[Crates]]:** You can get gold as a possible reward from the [[Vote Crate]].
-5. **[[Server Store]]:** You can buy gold from the server store for real money. Buying other items on the server store may also count as "spent gold" towards upgrading your in game [[Ranks|rank]].
+1. **[[Server Store]]:** You can buy gold from the server store for real money. Buying other items on the server store may also count as "spent gold" towards upgrading your in game [[Ranks|rank]].
+2. **[[Bingo]]:** Completing any Bingo cell gives 100 gold.
+3. **[[Guilds]]:** Doing guild quests allows you to earn gold. The amount of gold you earn can be upgraded with [[Guild Upgrades]].
+4. **[[Parties | Gold Parties]]:** After a certain amount (idk how much) of irl money has been spent in the [[Server Store]] a gold party happens at spawn (or `/warp party`). A notification will appear in chat letting you know it started. For 2 minutes, gold will spawn in a specific area at spawn and you can run around to pick up the gold. Make sure your inventory has atleast 1 empty slot to be able to pickup gold.
+5. **[[Crates]]:** You can get gold as a possible reward from the [[Vote Crate]].
 
 </details>
 
