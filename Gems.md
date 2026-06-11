@@ -15,7 +15,7 @@ Gems are the main attraction of the server. Gems are meant to help you in qualit
 <details open>
 <summary><h3> How to get gems </h3></summary>
 
-Gems are gotten from [[Shiny Crates]], [[Shimmering Crates]], or [[Geodes]]. Shiny and shimmering crates can be bought by either [gem shards](#shards) or [[gold|Gold]]. Geodes can be gotten by completing [[guild quests|Guilds]]. Shiny and shimmering crates give 5 gem related items (gem, enhancer, or polish). Geodes give 1 gem matching the rarity of the geode.
+Gems are gotten from [[Shiny Crate]], [[Shimmering Crate]], [[Geode]], or [[AFK Crate]. Shiny and shimmering crates can be bought by either [gem shards](#shards) or [[gold|Gold]]. Geodes can be gotten by completing [[guild quests|Guilds]]. AFK Crates are gotten with afk tokens earned at `/afk` Shiny and shimmering crates give 5 gem related items (gem, enhancer, or polish). Geodes give 1 gem matching the rarity of the geode.
 </details>
 
 
@@ -38,30 +38,59 @@ Gem shards are a currency used to purchase [[Shiny Crates]] and [[Shimmering Cra
 <a name="fuse"></a>
 <details open>
 <summary><h3> Fuse Gems </h3></summary>
+Fusing gems allows you to choose 3 gems and merge them into one. It costs 25000 gem shards to fuse gems. You can only fuse enhanced gems (so the gems you fuse together will have at least 2 effects on them), then it will randomly choose 1 effect from each of the 3 gems and make a new gem with the 3 chosen effects. Fused gems have a unique texture compared to normal gems as shown in the image below. You can fuse gems by either right clicking the npc at `/warp gems` or by using the `/fusion` command.
+<p align="center">
+<img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/Fused%20gem%20textures.png" alt="Fused gem textures" width="400">
+</p>
 </details>
 
 
 <a name="polish"></a>
 <details open>
 <summary><h3> Polish Gems </h3></summary>
+
+Polishing a gem increases the effects of the gem. You can only polish non ability gems. Polishes come in 6 rarities just like gems. They can be common, uncommon, rare, legendary, mythic, and ethereal. 
+
+Common to Mythic polishes increase a random effect on a gem to a certain star level. Common polishes increases a gem to 2 stars, uncommon does 3 stars, rare does 4 stars, and legendary does 5 stars. A mythic polish sets the gem to perfect, the max value it can be. An ethereal polish sets all effects on the gem to perfect.
+
+For example, for the [Tree Feller](#example2) gem, it vein mines 1-5 extra adjacent logs when you mine a log. At a star level of 1, it mines 1 extra logs, 2 stars mines 2.4 extra logs, 3 stars mines 3 extra logs, 4 stars mines 4 extra logs, 5 stars mines 4.6 extra logs, and perfect mines 5 extra logs. Having the minimum value being 0% and the maximum being 100%, 1 star is 0%, 2 stars is 35%, 3 stars is 50%, 4 stars is 75%, 5 stars is 90%, and perfect is 100%. (This is not linear, why is it not linear, this changes everything I thought I knew about polishing).
+
+All polishes have the same texture (shown below) but their name has different colored text based on rarity.
+<p align="center">
+<img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/Gem%20polish.png" alt="Gem Polish" width="100">
+</p>
+
+You can get polishes from [[Shiny Crate]], [[Shimmering Crate]], and [[AFK Crate]]. You can polish a gem using `/polish` or with the npc at `/warp gems`
+
 </details>
 
 
 <a name="socket"></a>
 <details open>
 <summary><h3> Socket Gems </h3></summary>
+
+Socketing allows you to put a gem in a [[Cosmetics]] armor piece. It can be done with any cosmetic armor and the gem's effect will be used as long as the cosmetic is equipped in `/cosmetic`. Only the cosmetic being used will have it's gem effect working so putting in 2 pant cosmetics will only make the first one work. You can socket using the `/socket` command or with the npc at `/warp gems`. Socketed gems can be unsocketed at any time using `/socket`.
+
 </details>
 
 
 <a name="enhance"></a>
 <details open>
 <summary><h3> Enhance Gems </h3></summary>
+
+You can enhance a gem using a gem enhancer to get multiple effects on a gem. A gem can only be enhanced 1 time so you can't stack infinite effects. Gem enhancers can be gotten through [[Shiny Crate]], [[Shimmering Crate]], or the [[AFK Crate]]. All gems come in enhancer form but you can't use the enhancers by themselves to get the gem effect. The enhancers need to be applied to a gem to be able to use it. You also can't polish an enhancer until you apply the effect onto a gem. You can't un-enhance a gem so make sure you enhance the correct gem. All gem enhancers have the same texture (shown below) but their name is a different color based on the rarity. 
+<p align="center">
+<img src="https://github.com/10Carries/Gemgrove-Wiki/blob/main/Gem%20Enhancer.png" alt="Gem Enhancer" width="100">
+</p>
+
 </details>
 
 
 <a name="recycle"></a>
 <details open>
 <summary><h3> Recycle Gems </h3></summary>
+All gems, enhancers, and polishes can be recycled. The amount of gem shards you get for recycling depends on the rarity of the item. Common gives 5 shards, uncommon gives 5 shards, rare gives 25 shards, legendary gives 200 shards, mythic gives 1000 shards, and Ethereal gives 10,000 shards. You can't get back recycled gems so recycle responsibly.
+
 </details>
 
 
@@ -86,8 +115,8 @@ Gem shards are a currency used to purchase [[Shiny Crates]] and [[Shimmering Cra
     <summary><b><img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/item/quartz.png" width="20" height="20" align="center"> Common Gems (Click to Collapse)</b></summary>
     <br>
 
-  | Gem Name | Ability & Effects |
-  | :--- | :--- |
+  | Gem Name | Ability & Effects | Can be polished? |
+  | :--- | :--- | :--- |
   | **Clear Quartz** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
   | **Onyx Shard** | Sed do eiusmod tempor incididunt ut labore et dolore magna. |
 
@@ -100,8 +129,8 @@ Gem shards are a currency used to purchase [[Shiny Crates]] and [[Shimmering Cra
     <summary><b><img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/item/amethyst_shard.png" width="20" height="20" align="center"> Uncommon Gems (Click to Collapse)</b></summary>
     <br>
 
-  | Gem Name | Ability & Effects |
-  | :--- | :--- |
+| Gem Name | Ability & Effects | Can be polished? |
+  | :--- | :--- | :--- |
   | **Amethyst Spire** | Ut enim ad minim veniam, quis nostrud exercitation ullamco. |
   | **Malachite Crystal** | Duis aute irure dolor in reprehenderit in voluptate velit. |
 
@@ -114,8 +143,8 @@ Gem shards are a currency used to purchase [[Shiny Crates]] and [[Shimmering Cra
     <summary><b><img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/item/emerald.png" width="20" height="20" align="center"> Rare Gems (Click to Collapse)</b></summary>
     <br>
 
-  | Gem Name | Ability & Effects |
-  | :--- | :--- |
+| Gem Name | Ability & Effects | Can be polished? |
+  | :--- | :--- | :--- |
   | **Flawless Emerald** | Excepteur sint occaecat cupidatat non proident, sunt in culpa. |
 
   </details>
@@ -127,8 +156,8 @@ Gem shards are a currency used to purchase [[Shiny Crates]] and [[Shimmering Cra
     <summary><b><img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/item/diamond.png" width="20" height="20" align="center"> Legendary Gems (Click to Collapse)</b></summary>
     <br>
 
-  | Gem Name | Ability & Effects |
-  | :--- | :--- |
+| Gem Name | Ability & Effects | Can be polished? |
+  | :--- | :--- | :--- |
   | **Perfect Diamond** | Mollis pretium lorem primis senectus rhoncus nisi sociosqu. |
 
   </details>
@@ -140,8 +169,8 @@ Gem shards are a currency used to purchase [[Shiny Crates]] and [[Shimmering Cra
     <summary><b><img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/item/ruby.png" width="20" height="20" align="center"> Mythic Gems (Click to Collapse)</b></summary>
     <br>
 
-  | Gem Name | Ability & Effects |
-  | :--- | :--- |
+| Gem Name | Ability & Effects | Can be polished? |
+  | :--- | :--- | :--- |
   | **Blood Ruby** | Torquent conubia integer parturient litora habitant. |
 
   </details>
@@ -153,8 +182,8 @@ Gem shards are a currency used to purchase [[Shiny Crates]] and [[Shimmering Cra
     <summary><b><img src="https://cdn.jsdelivr.net/gh/InventivetalentDev/minecraft-assets@1.20.1/assets/minecraft/textures/item/echo_shard.png" width="20" height="20" align="center"> Ethereal Gems (Click to Collapse)</b></summary>
     <br>
 
-  | Gem Name | Ability & Effects |
-  | :--- | :--- |
+| Gem Name | Ability & Effects | Can be polished? |
+  | :--- | :--- | :--- |
   | **Cosmic Echo Shard** | Fringilla mus sit interdum hendrerit senectus habitasse. |
 
   </details>
