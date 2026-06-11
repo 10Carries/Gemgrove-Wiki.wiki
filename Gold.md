@@ -20,15 +20,15 @@ Not to be confused with gold ingots, gold is the premium currency of the server.
 ### Where to use Gold and other benefits
 
 Spending gold upgrades your [[Rank]] in game. You can spend gold for:
-* **[[Jeweled Crate]]: Costs 3,000 gold per key
-* **[[Spawner Crate]]: Costs 3,000 gold per key
-* **[[Gear Crate]]: Costs 3,000 gold per key
-* **[[Legacy Crate]]: Costs 2,000 gold per key
-* **[[Legacy Shop]]: Costs 10,000 gold to directly buy a specific legacy item
-* **[[Decor Coupons]]: Costs 500 gold for 10 coupons
-* **[[Jeweled Crate]]: Costs 3,000 gold per key
-* **[[Shiny Crate]]: Costs 100 gold per crate
-* **[[Shimmering Crate]]: Costs 2,000 gold per crate
-* **[[Boosts]]: Different boosts have different costs
+* **[[Jeweled Crate]]**: Costs 3,000 gold per key
+* **[[Spawner Crate]]**: Costs 3,000 gold per key
+* **[[Gear Crate]]**: Costs 3,000 gold per key
+* **[[Legacy Crate]]**: Costs 2,000 gold per key
+* **[[Legacy Shop]]**: Costs 10,000 gold to directly buy a specific legacy item
+* **[[Decor Coupons]]**: Costs 500 gold for 10 coupons
+* **[[Jeweled Crate]]**: Costs 3,000 gold per key
+* **[[Shiny Crate]]**: Costs 100 gold per crate
+* **[[Shimmering Crate]]**: Costs 2,000 gold per crate
+* **[[Boosts]]**: Different boosts have different costs
 
 Most items can be bought in game at `/warp crates` or with `/store`. Boosts are bought with the command `/boosts`.
