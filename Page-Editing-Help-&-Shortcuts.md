@@ -1,4 +1,4 @@
-When you edit a page, check the Preview to make sure nothing broke before you save.
+When you edit a page, check the Preview to make sure nothing broke before you save. Leave an edit message about what you changed for better organization.
 <a name="link"></a>
 ## Link to a specific section on this page:<br>
 do `[Visible text](#assigned-name)` where the fast link is
